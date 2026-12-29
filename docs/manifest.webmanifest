@@ -1,0 +1,20 @@
+{
+  "name": "EmbedLink Gadget 嵌入連結小工具",
+  "short_name": "EmbedLink",
+  "description": "把社群連結換成 Discord 等聊天軟體能直接預覽的版本",
+  "lang": "zh-Hant",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2f7fd0",
+  "icons": [
+    { "src": "icons/icon192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "share_target": {
+    "action": ".",
+    "method": "GET",
+    "params": { "title": "title", "text": "text", "url": "url" }
+  }
+}

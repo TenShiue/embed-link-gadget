@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EmbedLink Gadget 嵌入連結小工具</title>
+<meta name="theme-color" content="#2f7fd0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon192.png">
+<style>
+  :root { --bg:#fff; --surface:#f4f6f9; --text:#1c2330; --muted:#687386; --border:#dde3ec; --accent:#2f7fd0; --on:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1e222b; --surface:#262b36; --text:#e8ecf3; --muted:#9aa5b8; --border:#394152; --accent:#5aa7e8; --on:#0d1520; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, "Microsoft JhengHei", sans-serif; background:var(--bg); color:var(--text); }
+  main { max-width:520px; margin:0 auto; padding:20px 16px 40px; display:flex; flex-direction:column; gap:12px; }
+  header { display:flex; align-items:center; gap:12px; }
+  .logo { width:44px; height:44px; border-radius:12px; background:var(--accent); color:var(--on);
+          display:flex; align-items:center; justify-content:center; font-weight:800; font-size:20px; }
+  h1 { font-size:19px; margin:0; } header span { font-size:12px; color:var(--muted); }
+  label { font-size:13px; color:var(--muted); font-weight:600; }
+  textarea { width:100%; min-height:72px; padding:12px; font-size:15px; border:1px solid var(--border);
+             border-radius:12px; background:var(--bg); color:var(--text); resize:vertical; }
+  .out { border:1px dashed var(--accent); border-radius:12px; padding:14px; font-size:15px;
+         word-break:break-all; min-height:54px; background:var(--surface); }
+  .hint { font-size:13px; color:var(--muted); }
+  .row { display:flex; gap:10px; } .row > * { flex:1; }
+  button { padding:14px 10px; border-radius:12px; cursor:pointer; border:1px solid var(--border);
+           background:var(--surface); color:var(--text); font-size:16px; font-weight:700; }
+  button.primary { background:var(--accent); color:var(--on); border-color:var(--accent); }
+  button:active { transform:scale(.98); }
+  .toast { border:1px solid var(--border); border-radius:12px; padding:12px 14px; background:var(--surface); font-size:14px; }
+  footer { font-size:12px; color:var(--muted); line-height:1.7; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo">Fx</div>
+    <div><h1>EmbedLink Gadget</h1><span>嵌入連結小工具 · 手機分享版</span></div>
+  </header>
+  <label for="input">分享進來的連結（或貼上連結）</label>
+  <textarea id="input" placeholder="把 X、Bilibili、Pixiv、FB、IG、TikTok、Reddit、Threads、Bluesky 連結貼在這裡"></textarea>
+  <label>嵌入友善版</label>
+  <div class="out" id="output">（貼上連結後顯示）</div>
+  <div class="hint" id="hint"></div>
+  <div class="row">
+    <button class="primary" id="copyBtn">複製友善連結</button>
+    <button id="pasteBtn">貼上</button>
+  </div>
+  <div class="toast" id="toast" hidden></div>
+  <footer>
+    Android：用 Chrome 開啟本頁 → 選單「安裝應用程式」，之後在任何 App 按分享就能選 EmbedLink Gadget。<br>
+    轉換在本機完成，不收集資料。
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

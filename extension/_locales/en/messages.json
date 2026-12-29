@@ -1,0 +1,6 @@
+{
+  "extName": { "message": "EmbedLink Gadget" },
+  "extDesc": { "message": "Turn X, Bilibili, Pixiv, Facebook, Instagram, TikTok, Reddit, Threads and Bluesky links into versions Discord and other chat apps can preview." },
+  "cmdCopy": { "message": "Copy embed-friendly link for current tab" },
+  "menuCopy": { "message": "Copy embed-friendly link" }
+}

@@ -1,0 +1,6 @@
+{
+  "extName": { "message": "EmbedLink Gadget 嵌入連結小工具" },
+  "extDesc": { "message": "把 X、Bilibili、Pixiv、FB、IG、TikTok、Reddit、Threads、Bluesky 連結換成 Discord 等聊天軟體能直接預覽的版本。" },
+  "cmdCopy": { "message": "複製目前分頁的嵌入友善連結" },
+  "menuCopy": { "message": "複製嵌入友善連結" }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="popup">
+  <header>
+    <div class="logo">Fx</div>
+    <div>
+      <b>EmbedLink Gadget</b>
+      <span>嵌入連結小工具 · v0.1.0</span>
+    </div>
+  </header>
+  <main>
+    <label for="input">目前分頁 / 貼上的連結</label>
+    <input type="text" id="input" placeholder="貼上 X、Bilibili、Pixiv… 連結">
+    <label>嵌入友善版</label>
+    <div class="out" id="output">（貼上連結後顯示）</div>
+    <div class="hint" id="hint"></div>
+    <div class="row">
+      <button class="primary" id="copyBtn">複製友善連結</button>
+      <button id="origBtn">複製原連結</button>
+    </div>
+    <div class="toast" id="toast" hidden></div>
+    <footer>
+      <span>右鍵連結或 Alt+Shift+C 也能複製</span>
+      <a href="#" id="optionsLink">設定</a>
+    </footer>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
